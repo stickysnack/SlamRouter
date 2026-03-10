@@ -6,6 +6,14 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8B3E6E833F40F5F3005C0C01 /* SlamRouter/SlamRouterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3E6E7F3F40F5C4005C0C01 /* SlamRouter/SlamRouterApp.swift */; };
+		8B3E6E843F40F5F3005C0C01 /* SlamRouter/ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3E6E803F40F5C4005C0C01 /* SlamRouter/ContentView.swift */; };
+		8B3E6E853F40F5F3005C0C01 /* SlamRouter/StreamingManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B3E6E813F40F5C4005C0C01 /* SlamRouter/StreamingManager.swift */; };
+		8B3E6E863F40F5F3005C0C01 /* SlamRouter/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8B3E6E823F40F5C4005C0C01 /* SlamRouter/Assets.xcassets */; };
+		8B3E6E883F40F604005C0C01 /* SlamRouter/LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 8B3E6E873F40F604005C0C01 /* SlamRouter/LaunchScreen.storyboard */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		454534552EED4B5700F39175 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +35,11 @@
 		454534472EED4B5100F39175 /* SlamRouter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SlamRouter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		454534542EED4B5700F39175 /* SlamRouterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SlamRouterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		4545345E2EED4B5700F39175 /* SlamRouterUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SlamRouterUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B3E6E7F3F40F5C4005C0C01 /* SlamRouter/SlamRouterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlamRouter/SlamRouterApp.swift; sourceTree = "<group>"; };
+		8B3E6E803F40F5C4005C0C01 /* SlamRouter/ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlamRouter/ContentView.swift; sourceTree = "<group>"; };
+		8B3E6E813F40F5C4005C0C01 /* SlamRouter/StreamingManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SlamRouter/StreamingManager.swift; sourceTree = "<group>"; };
+		8B3E6E823F40F5C4005C0C01 /* SlamRouter/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = SlamRouter/Assets.xcassets; sourceTree = "<group>"; };
+		8B3E6E873F40F604005C0C01 /* SlamRouter/LaunchScreen.storyboard */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; path = SlamRouter/LaunchScreen.storyboard; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -79,6 +92,7 @@
 				454534572EED4B5700F39175 /* SlamRouterTests */,
 				454534612EED4B5700F39175 /* SlamRouterUITests */,
 				454534482EED4B5100F39175 /* Products */,
+				454534962EED5FE700F39175 /* Recovered References */,
 			);
 			sourceTree = "<group>";
 		};
@@ -90,6 +104,18 @@
 				4545345E2EED4B5700F39175 /* SlamRouterUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		454534962EED5FE700F39175 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				8B3E6E7F3F40F5C4005C0C01 /* SlamRouter/SlamRouterApp.swift */,
+				8B3E6E803F40F5C4005C0C01 /* SlamRouter/ContentView.swift */,
+				8B3E6E813F40F5C4005C0C01 /* SlamRouter/StreamingManager.swift */,
+				8B3E6E823F40F5C4005C0C01 /* SlamRouter/Assets.xcassets */,
+				8B3E6E873F40F604005C0C01 /* SlamRouter/LaunchScreen.storyboard */,
+			);
+			name = "Recovered References";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -106,9 +132,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				454534492EED4B5100F39175 /* SlamRouter */,
 			);
 			name = SlamRouter;
 			packageProductDependencies = (
@@ -212,6 +235,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8B3E6E863F40F5F3005C0C01 /* SlamRouter/Assets.xcassets in Resources */,
+				8B3E6E883F40F604005C0C01 /* SlamRouter/LaunchScreen.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -236,6 +261,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8B3E6E833F40F5F3005C0C01 /* SlamRouter/SlamRouterApp.swift in Sources */,
+				8B3E6E843F40F5F3005C0C01 /* SlamRouter/ContentView.swift in Sources */,
+				8B3E6E853F40F5F3005C0C01 /* SlamRouter/StreamingManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -399,12 +427,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = V94X55MV94;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SlamRouter/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -431,12 +456,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = V94X55MV94;
 				ENABLE_PREVIEWS = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
-				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = SlamRouter/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
